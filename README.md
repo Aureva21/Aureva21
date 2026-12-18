@@ -3,13 +3,6 @@
 
 ---
 
-### 🔬 What I'm looking for this year
-I'm looking to get involved in **research projects in bioinformatics, computational biology and data science applied to biological data**. I'm particularly motivated to build skills in **deep learning and computer vision**, and to apply them to biological questions.
-
-I'm a third-year student applying to master's programmes in these fields, and I'm available a few hours per week. If you work in this area and have a small, well-defined project where an extra pair of hands could help, I'd be glad to hear from you.
-
----
-
 ### 🎓 My Background: A Multidisciplinary Approach
 I am currently enrolled in the **Multidisciplinary Undergraduate Cycle (CPES)**, a rigorous program that combines:
 - **Technical Skills**: Mathematics, statistics, computer science, and data science.
@@ -17,7 +10,7 @@ I am currently enrolled in the **Multidisciplinary Undergraduate Cycle (CPES)**,
 
 This training allows me to tackle technological challenges with a **holistic perspective**, integrating technical, ethical, and societal dimensions.
 
-So far I have worked on **health data**: NLP and machine learning on medical text (internships in health data science), and statistical analysis of public health datasets. I now want to move toward **biological data**.
+So far I have worked on **health data**: NLP and machine learning on medical text (internships in health data science), and statistical analysis of public health datasets. 
 
 ---
 
